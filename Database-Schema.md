@@ -42,6 +42,17 @@
 | updated_at  | date_time   |                                      |
 
 
+## Channel Messages Table
+| column name | column type | constraints                           |
+|-------------|-------------|---------------------------------------|
+| id          | int         | PK                                    |
+| user_id     | int         | FK (references users.id), not null    |
+| channel_id  | int         | FK (references channels.id), not null |
+| content     | varchar     | not null                              |
+| created_at  | date_time   |                                       |
+| updated_at  | date_time   |                                       |
+
+
 ## Direct Messages Table
 | column name      | column type | constraints                        |
 |------------------|-------------|------------------------------------|
@@ -53,12 +64,3 @@
 | updated_at       | date_time   |                                    |
 
 
-## Channel Messages Table
-| column name | column type | constraints                           |
-|-------------|-------------|---------------------------------------|
-| id          | int         | PK                                    |
-| user_id     | int         | FK (references users.id), not null    |
-| channel_id  | int         | FK (references channels.id), not null |
-| content     | varchar     | not null                              |
-| created_at  | date_time   |                                       |
-| updated_at  | date_time   |                                       |
