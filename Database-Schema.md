@@ -1,1 +1,1 @@
-temp
+![db-schema-png](https://github.com/tannerhladek/cacophony/blob/main/app/db_schema/cacophony-discord-clone.png)
