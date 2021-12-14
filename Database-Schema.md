@@ -53,14 +53,4 @@
 | updated_at  | date_time   |                                       |
 
 
-## Direct Messages Table
-| column name      | column type | constraints                        |
-|------------------|-------------|------------------------------------|
-| id               | int         | PK                                 |
-| creator_user_id  | int         | FK (references users.id), not null |
-| receiver_user_id | int         | FK (references users.id), not null |
-| content          | varchar     | not null                           |
-| created_at       | date_time   |                                    |
-| updated_at       | date_time   |                                    |
-
 
