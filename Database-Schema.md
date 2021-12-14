@@ -42,7 +42,7 @@
 | updated_at  | date_time   |                                      |
 
 
-## Channel Messages Table
+## Messages Table
 | column name | column type | constraints                           |
 |-------------|-------------|---------------------------------------|
 | id          | int         | PK                                    |
